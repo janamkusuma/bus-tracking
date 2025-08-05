@@ -1,0 +1,441 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Dancing Script", cursive;
+}
+
+body {
+  background: url("home.jpg") no-repeat center center/cover;
+  height: 100vh;
+  animation: backgroundZoom 10s infinite alternate;
+}
+
+/* 🌟 Navbar & Headings - Elegant Cursive */
+.nav-links a,
+h1,
+h2 {
+  font-family: "Pacifico", cursive;
+}
+
+/* 🌟 Body & Paragraphs - Readable Cursive */
+body,
+p {
+  font-family: "Dancing Script", cursive;
+}
+
+/* Navigation Bar */
+header {
+  position: absolute;
+  top: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+nav {
+  padding: 10px 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Navigation Container */
+.nav-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+/* Circular Image */
+.circular-image {
+  width: 70px; /* Adjust size as needed */
+  height: 70px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid white;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+  flex-shrink: 0; /* Prevent shrinking */
+  transition: transform 0.5s ease-in-out; /* Smooth transition */
+}
+
+.circular-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Add Rotation Effect on Hover */
+.circular-image:hover {
+  transform: rotate(360deg);
+}
+
+/* Navigation Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-grow: 1;
+  justify-content: center;
+  gap: 40px; /* Ensures equal spacing */
+  padding: 0;
+}
+
+.nav-links li {
+  display: inline;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.nav-links a {
+  color: black;
+  text-decoration: none;
+  font-size: 30px;
+  font-weight: bold;
+  padding: 10px 15px;
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-links a:hover {
+  background: #ff9900e8;
+  border-radius: 5px;
+  transform: scale(1.1);
+}
+
+.background-container {
+  background: url("/images/bus4.jpg") no-repeat center center/cover;
+  height: 100vh;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* Text animation container */
+.text-container {
+  position: relative;
+  overflow: hidden;
+  height: 80px;
+  width: 80%;
+  max-width: 800px;
+}
+
+#animated-text {
+  font-size: 50px;
+  margin: 0;
+  opacity: 0;
+  position: absolute;
+  animation: slideInOut 4s ease-in-out infinite;
+  text-shadow: 2px 4px 6px rgba(0, 0, 0, 0.7);
+}
+
+/* Slide-in and slide-out animation (Left to Right) */
+@keyframes slideInOut {
+  0% {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+  20% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  80% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+}
+/* Login Button Styling */
+.login-btn {
+  padding: 8px 15px;
+  border-radius: 5px;
+}
+
+.login-btn:hover {
+  background: #e68900;
+  cursor: pointer;
+}
+
+/* Full-screen Background */
+body {
+  background: url("home.jpg") no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Overlay Effect */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* Dark Overlay */
+  z-index: -1;
+}
+
+/* Glassmorphic Login Modal */
+.modal {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Login Form Content */
+.modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.modal-content h2 {
+  font-size: 26px;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Input Fields */
+.modal-content input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 16px;
+}
+
+.modal-content input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* Password Visibility Toggle */
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper .toggle-password {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #fff;
+}
+
+/* Remember Me & Forgot Password */
+.remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.remember-forgot a {
+  color: #f7b731;
+  text-decoration: none;
+}
+
+.remember-forgot a:hover {
+  text-decoration: underline;
+}
+
+/* Submit Button */
+.login-submit {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #ff7eb3, #ff758c);
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-submit:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 117, 140, 0.5);
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 24px;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -60%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* Glassmorphic Registration Modal */
+#registerModal {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Registration Form Content */
+#registerModal .modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#registerModal .modal-content h2 {
+  font-size: 26px;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Input Fields */
+#registerModal input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 16px;
+}
+
+#registerModal input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* Password Visibility Toggle */
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper .toggle-password {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #fff;
+}
+
+/* Register Button */
+.register-submit {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #42a5f5, #1e88e5);
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-submit:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(66, 165, 245, 0.5);
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -60%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  nav {
+    width: 95%;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .circular-image {
+    width: 40px;
+    height: 40px;
+  }
+  .modal {
+    width: 90%;
+  }
+  #registerModal {
+    width: 90%;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes backgroundZoom {
+  from {
+    background-size: 100%;
+  }
+  to {
+    background-size: 110%;
+  }
+}

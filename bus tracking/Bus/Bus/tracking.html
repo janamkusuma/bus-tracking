@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracking - Bus Tracking</title>
+    <link rel="stylesheet" href="tracking.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <div class="nav-container">
+                <!-- Circular Logo -->
+                <div class="circular-image">
+                    <a href="main.html">
+                        <img src="vvitlogo.jpg" alt="Logo" style="cursor: pointer">
+                    </a>
+                </div>
+
+                <!-- Navigation Links -->
+                <ul class="nav-links">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="tracking.html">Tracking</a></li>
+                    <li><a href="resource.html">Resource</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="main.html" class="login-btn" onclick="openLogin()">Login</a></li>
+                    <li><a href="#" onclick="logoutUser()">Logout</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Tracking Section -->
+    <main>
+        <section class="tracking">
+            <h1>TRACKING</h1>
+
+            <!-- 🚀 Search Bar -->
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search Bus Number..." onkeyup="searchBus()">
+            </div>
+
+            <!-- 🚍 Bus List -->
+            <div class="bus-list">
+                <div class="bus-item" data-bus-number="AP 07 VT 0909">
+                    <p class="bus-name">VVIT BUS 1</p>
+                    <p class="bus-number">AP 07 VT 0909</p>
+                </div>
+
+                <div class="bus-item" data-bus-number="AP 07 VT 1030">
+                    <p class="bus-name">VVIT BUS 2</p>
+                    <p class="bus-number">AP 07 VT 1030</p>
+                </div>
+
+                <div class="bus-item" data-bus-number="AP 07 VT 7788">
+                    <p class="bus-name">VVIT BUS 3</p>
+                    <p class="bus-number">AP 07 VT 7788</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="login.js"></script>
+    <script>
+        // 🔍 Search Bus Function
+        function searchBus() {
+            let input = document.getElementById("searchInput").value.toLowerCase();
+            let buses = document.querySelectorAll(".bus-item");
+
+            buses.forEach(bus => {
+                let busNumber = bus.getAttribute("data-bus-number").toLowerCase();
+                if (busNumber.includes(input)) {
+                    bus.style.display = "flex"; // Show matching buses
+                } else {
+                    bus.style.display = "none"; // Hide non-matching buses
+                }
+            });
+        }
+
+        // 🚪 Logout Function
+        function logoutUser() {
+            localStorage.removeItem("user");
+            alert("Logged out successfully!");
+            window.location.href = "main.html";
+        }
+    </script>
+
+    <!-- Footer -->
+    <footer>
+        <img src="bottom-border.png" alt="Bottom Border">
+    </footer>
+</body>
+</html>

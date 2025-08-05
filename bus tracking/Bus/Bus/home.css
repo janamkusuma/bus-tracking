@@ -1,0 +1,308 @@
+/* 🌟 Reset Default Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* 🌟 Navbar & Headings - Elegant Cursive */
+.nav-links a,
+h1,
+h2 {
+  font-family: "Pacifico", cursive;
+}
+
+/* 🌟 Body & Paragraphs - Readable Cursive */
+body,
+p {
+  font-family: "Dancing Script", cursive;
+}
+
+/* 🌟 Body Background */
+body {
+  background: #fff;
+  overflow-x: hidden; /* Prevents horizontal scroll */
+}
+
+/* 🌟 Navigation Bar */
+header {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  animation: fadeInDown 1s ease-out; /* Navigation appears from top */
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  width: 80%;
+  padding: 10px 20px;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+/* 🌟 Circular Logo */
+/* Circular Image */
+.circular-image {
+  width: 70px; /* Adjust size as needed */
+  height: 70px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid white;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+  flex-shrink: 0; /* Prevent shrinking */
+  transition: transform 0.5s ease-in-out; /* Smooth transition */
+}
+
+.circular-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Add Rotation Effect on Hover */
+.circular-image:hover {
+  transform: rotate(360deg);
+}
+
+/* 🌟 Navigation Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-grow: 1;
+  justify-content: center;
+  gap: 50px;
+}
+
+.nav-links li {
+  display: inline;
+}
+
+.nav-links a {
+  color: black;
+  text-decoration: none;
+  font-size: 30px;
+  font-weight: bold;
+  padding: 10px 15px;
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-links a:hover {
+  background: #ff9800;
+  border-radius: 5px;
+  transform: scale(1.1);
+}
+
+/* 🌟 Hero Section */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  opacity: 0;
+  animation: fadeInUp 1.2s ease-out forwards;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 20px;
+  color: #666;
+}
+
+/* 🌟 Features Section */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+/* 🌟 Feature Card Styling */
+.feature {
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+  border-radius: 15px;
+  padding: 25px;
+  color: white;
+  transition: all 0.3s ease-in-out;
+  opacity: 0;
+  transform: translateY(50px) scale(0.9);
+  animation: slideIn 1s ease-out forwards;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+/* 🕒 Staggered Animations for Each Feature */
+.feature:nth-child(1) {
+  animation-delay: 0.2s;
+}
+.feature:nth-child(2) {
+  animation-delay: 0.4s;
+}
+.feature:nth-child(3) {
+  animation-delay: 0.6s;
+}
+.feature:nth-child(4) {
+  animation-delay: 0.8s;
+}
+.feature:nth-child(5) {
+  animation-delay: 1s;
+}
+.feature:nth-child(6) {
+  animation-delay: 1.2s;
+}
+
+/* 🌟 Floating Hover Effect */
+.feature:hover {
+  transform: scale(1.05) translateY(-5px);
+  box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* 🌟 Image Animation */
+.feature img {
+  width: 80%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.feature:hover img {
+  transform: scale(1.1);
+}
+
+/* 🌟 Text Styling */
+.feature h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.feature p {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* 🌟 Animated Background Overlay */
+.feature::before {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.2) 0%,
+    rgba(255, 255, 255, 0) 50%
+  );
+  top: -100%;
+  left: -100%;
+  transition: all 0.5s ease-in-out;
+}
+
+.feature:hover::before {
+  top: 0;
+  left: 0;
+}
+
+/* 🌟 Keyframe Animations */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(50px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* 🌟 Responsive Design */
+@media (max-width: 768px) {
+  .features {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 🌟 Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  opacity: 0;
+  animation: fadeInUp 1.5s ease-out forwards;
+}
+
+footer img {
+  width: 100%;
+  height: auto;
+}
+
+/* 🌟 Keyframe Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounceIn {
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* 🌟 Responsive Design */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .circular-image {
+    width: 50px;
+    height: 50px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+}

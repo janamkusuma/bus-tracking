@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bus Tracking</title>
+    <link rel="stylesheet" href="about.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+    <!-- Navigation Bar with Circular Image -->
+    <header>
+      <nav>
+        <div class="nav-container">
+          <!-- Circular Image -->
+          <div class="circular-image">
+            <a href="main.html">
+              <img
+                src="vvitlogo.jpg"
+                alt="Logo"
+                href="main.html"
+                style="cursor: pointer"
+              />
+            </a>
+          </div>
+
+          <!-- Navigation Links -->
+          <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="tracking.html">Tracking</a></li>
+            <li><a href="resource.html">Resource</a></li>
+            <li><a href="about.html">About</a></li>
+            <li>
+              <a href="main.html" class="login-btn" onclick="openLogin()"
+                >Login</a
+              >
+            </li>
+            <li><a href="#" onclick="logoutUser()">Logout</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <div class="about-outer">
+        <div id="team-info">
+          <h2 class="about-class">About Us</h2>
+          <p class="info-c  lass">
+            Our live bus tracking application provides real-time location
+            updates for college buses for our college ensuring students and
+            staff have a reliable and efficient way to plan their journeys.<br /><br />This
+            app is developed by a dedicated team of students passionate about
+            using technology to improve transportation efficiency for our
+            college community.....
+          </p>
+        </div>
+        <div id="contact-info">
+          <h2 class="contact-class">Contact Us</h2>
+          <p>•Contact No -xxxxxx6789</p>
+          <div id="email-info">
+            <p>•Email - <a href="#"> someone@gmail.com</a></p>
+          </div>
+          <p><address>•Address: Nambur, Guntur Dist, Andhra Pradesh</address></p>
+        </div>
+        <div id="social-info">
+          <h2 class="social-class">Social Connect</h2>
+          <a href="#"><i class="fa-brands fa-facebook" id="icon-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram" id="icon-instagram"></i></a>
+        </div>
+      </div>
+    </main>
+
+    <script>
+      // Check if user is logged in
+      function checkUserSession() {
+        const user = localStorage.getItem("user");
+        if (!user) {
+          // If no user is found, redirect to login page
+          alert("You must log in first!");
+          window.location.href = "main.html"; // Redirect to login page
+        }
+      }
+    
+      // Run the function on page load
+      checkUserSession();
+    </script>
+    <script src="login.js"></script>
+
+
+
+<script>
+  function logoutUser() {
+    localStorage.removeItem("user"); // Remove user session
+    alert("Logged out successfully!");
+    window.location.href = "main.html"; // Redirect to login page
+  }
+</script>
+
+  </body>
+</html>

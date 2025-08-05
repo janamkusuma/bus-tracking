@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tracking - Bus Tracking</title>
+    <link rel="stylesheet" href="resource.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <header>
+      <nav>
+        <div class="nav-container">
+          <!-- Circular Logo -->
+          <div class="circular-image">
+            <a href="main.html">
+              <img
+                src="vvitlogo.jpg"
+                alt="Logo"
+                href="main.html"
+                style="cursor: pointer"
+              />
+            </a>
+          </div>
+
+          <!-- Navigation Links -->
+          <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="tracking.html">Tracking</a></li>
+            <li><a href="resource.html">Resource</a></li>
+            <li><a href="about.html">About</a></li>
+            <li>
+              <a href="main.html" class="login-btn" onclick="openLogin()"
+                >Login</a
+              >
+            </li>
+            <li><a href="#" onclick="logoutUser()">Logout</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Resource Section -->
+    <main>
+      <div class="resource-box">
+        <div class="resource-content">
+          <h2 class="bounce">🚍 GPS Tracking Hardware and Software</h2>
+          <p class="fade-in">
+            For real-time bus tracking, you’ll need hardware (GPS devices) along
+            with software that can display the real-time data.
+          </p>
+          <h3 class="fade-in">• Track Your Bus</h3>
+          <p class="fade-in">
+            A hardware and software solution to track buses in real time. This
+            involves GPS trackers installed on buses, and the software can help
+            monitor the location on a web dashboard or mobile app.
+          </p>
+
+          <h3 class="fade-in">📡 Fleet Management System</h3>
+          <p class="fade-in">
+            Samsara offers a fleet management system with real-time GPS tracking
+            for buses, along with data analytics and route optimization. The
+            platform also provides easy-to-read dashboards and reporting tools.
+          </p>
+          <p class="fade-in">
+            Provides GPS tracking solutions for bus fleets, with features such
+            as route planning, vehicle diagnostics, and driver behavior
+            monitoring.
+          </p>
+          <a
+            href="https://techiesms.com/product/ai-thinker-a9g-development-board/?srsltid=AfmBOoqfrtCGKmefdAW3bXpP2bdeDBuIGoKr2bJVXRUKPj-gGtgVhBnD"
+            target="_blank"
+            class="purchase-link"
+            >purchase the device...</a
+          >
+        </div>
+
+        <div class="resource-image slide-in">
+          <img src="electrictic_image.jpg" alt="GPS Tracking Hardware" />
+        </div>
+      </div>
+    </main>
+
+    <script>
+      // Check if user is logged in
+      function checkUserSession() {
+        const user = localStorage.getItem("user");
+        if (!user) {
+          // If no user is found, redirect to login page
+          alert("You must log in first!");
+          window.location.href = "main.html"; // Redirect to login page
+        }
+      }
+    
+      // Run the function on page load
+      checkUserSession();
+    </script>
+    <script src="login.js"></script>
+
+
+
+<script>
+  function logoutUser() {
+    localStorage.removeItem("user"); // Remove user session
+    alert("Logged out successfully!");
+    window.location.href = "main.html"; // Redirect to login page
+  }
+</script>
+
+    <!-- Footer -->
+    <footer>
+      <img src="bottom-border.png" alt="Bottom Border" />
+    </footer>
+  </body>
+</html>

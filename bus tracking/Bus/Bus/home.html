@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bus Tracking</title>
+    <link rel="stylesheet" href="home.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar with Circular Image -->
+    <header>
+      <nav>
+        <div class="nav-container">
+          <!-- Circular Image -->
+          <div class="circular-image">
+            <a href="main.html">
+              <img
+                src="vvitlogo.jpg"
+                alt="Logo"
+                href="main.html"
+                style="cursor: pointer"
+              />
+            </a>
+          </div>
+
+          <!-- Navigation Links -->
+          <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="tracking.html">Tracking</a></li>
+            <li><a href="resource.html">Resource</a></li>
+            <li><a href="about.html">About</a></li>
+            <li>
+              <a href="main.html" class="login-btn" onclick="openLogin()"
+                >Login</a
+              >
+            </li>
+            <li><a href="#" onclick="logoutUser()">Logout</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <section class="hero">
+        <h1>Welcome to Live Location Tracker</h1>
+        <p>Track anything, anywhere, in real-time</p>
+        <p>Real-time GPS tracking system</p>
+      </section>
+
+      <!-- Features Section -->
+      <section class="features">
+        <div class="feature">
+          <img src="bus-map.png" alt="Bus Map" />
+          <h2>Real-Time Location Tracking</h2>
+          <p>
+            View live bus positions on a map and estimate arrival times,
+            avoiding long waits.
+          </p>
+        </div>
+
+        <div class="feature">
+          <img src="features.png" alt="ETA Features" />
+          <h2>Estimated Arrival Time (ETA)</h2>
+          <p>
+            Displays estimated arrival times at stops, helping commuters plan
+            travel efficiently.
+          </p>
+        </div>
+
+        <div class="feature">
+          <img src="map in desktop,mobile.jpg" alt="Route Info" />
+          <h2>Route Information</h2>
+          <p>
+            Access detailed bus routes, including stops, schedules, and
+            frequency for better trip planning.
+          </p>
+        </div>
+
+        <div class="feature">
+          <img src="Notifications and Alerts.jpg" alt="Notifications" />
+          <h2>Notifications and Alerts</h2>
+          <p>
+            Get real-time alerts for delays, detours, or service disruptions,
+            keeping passengers informed.
+          </p>
+        </div>
+
+        <div class="feature">
+          <img src="multiple bus tracking.jpg" alt="Multiple Tracking" />
+          <h2>Multiple Bus Tracking</h2>
+          <p>
+            Track multiple buses simultaneously, useful for commuters switching
+            between routes.
+          </p>
+        </div>
+
+        <div class="feature">
+          <img src="Mobile App and Web Access.jpg" alt="Mobile Access" />
+          <h2>Mobile & Web Access</h2>
+          <p>
+            Use our mobile app or web platform for live data, maps, and
+            schedules anytime, anywhere.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      // Check if user is logged in
+      function checkUserSession() {
+        const user = localStorage.getItem("user");
+        if (!user) {
+          // If no user is found, redirect to login page
+          alert("You must log in first!");
+          window.location.href = "main.html"; // Redirect to login page
+        }
+      }
+    
+      // Run the function on page load
+      checkUserSession();
+
+    </script>
+    <script src="login.js"></script>
+
+
+<script>
+  function logoutUser() {
+    localStorage.removeItem("user"); // Remove user session
+    alert("Logged out successfully!");
+    window.location.href = "main.html"; // Redirect to login page
+  }
+</script>
+
+
+    <!-- Footer -->
+    <footer>
+      <img src="bottom-border.png" alt="Bottom Border" />
+    </footer>
+  </body>
+</html>

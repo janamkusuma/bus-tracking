@@ -1,0 +1,282 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* 🌟 Navbar & Headings - Elegant Cursive */
+.nav-links a,
+h1,
+h2 {
+  font-family: "Pacifico", cursive;
+}
+
+/* 🌟 Body & Paragraphs - Readable Cursive */
+body,
+p {
+  font-family: "Dancing Script", cursive;
+}
+
+/* Navigation Bar */
+header {
+  position: absolute;
+  top: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  animation: fadeInDown 1s ease-out;
+}
+
+nav {
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  width: 80%;
+}
+
+/* Navigation Container */
+.nav-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+/* Circular Image */
+.circular-image {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid white;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+  flex-shrink: 0;
+  transition: transform 0.3s ease-in-out;
+}
+
+.circular-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Circular Image Hover Effect */
+.circular-image:hover {
+  transform: rotate(360deg);
+}
+
+/* Navigation Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-grow: 1;
+  justify-content: center;
+  gap: 40px;
+  padding: 0;
+}
+
+.nav-links li {
+  display: inline;
+}
+
+.nav-links a {
+  color: black;
+  text-decoration: none;
+  font-size: 30px;
+  font-weight: bold;
+  padding: 10px 15px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Navigation Hover Effect */
+.nav-links a:hover {
+  background: #ff9800;
+  border-radius: 5px;
+  transform: scale(1.1);
+}
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* General Styles for the About Section */
+.about-outer {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  margin: 100px auto;
+  max-width: 750px;
+  padding: 30px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease-in-out; /* Smooth hover effect */
+  animation: fadeIn 1s ease-in-out forwards;
+}
+
+/* Title Styling */
+.about-class {
+  font-size: 28px;
+  font-weight: bold;
+  color: #444;
+  margin-bottom: 15px;
+  text-transform: capitalize;
+  position: relative;
+  display: inline-block;
+  transition: all 0.4s ease-in-out;
+}
+
+/* Decorative Line Under Title */
+.about-class::after,
+.contact-class::after,
+.social-class::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 3px;
+  background-color: #ff6600;
+  margin: 10px auto;
+  transition: width 0.4s ease-in-out;
+}
+/* Paragraph Styling */
+.info-class {
+  font-size: 18px;
+  margin: 15px 0;
+  color: #555;
+  line-height: 1.8;
+  opacity: 0.9;
+  transition: transform 0.4s ease-in-out, opacity 0.4s ease-in-out;
+}
+
+/* Hover Animation for Card */
+.about-outer:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Hover Animation for Title */
+.about-outer:hover .about-class {
+  color: #ff6600;
+  transform: scale(1.05);
+}
+.about-outer:hover .contact-class {
+  color: #ff6600;
+  transform: scale(1.05);
+}
+.about-outer:hover .social-class {
+  color: #ff6600;
+  transform: scale(1.05);
+}
+.about-outer:hover .about-class::after {
+  width: 60px; /* Expands the decorative line on hover */
+}
+.about-outer:hover .contact-class::after {
+  width: 60px; /* Expands the decorative line on hover */
+}
+.about-outer:hover .social-class::after {
+  width: 60px; /* Expands the decorative line on hover */
+}
+/* Hover Animation for Paragraph */
+.about-outer:hover .info-class {
+  transform: translateY(10px); /* Slight movement on hover */
+  opacity: 1; /* Increases clarity on hover */
+}
+
+/* Background Decorations */
+.about-outer::before {
+  content: "";
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 150px;
+  height: 150px;
+  background-color: #ff6600;
+  border-radius: 50%;
+  opacity: 0.2;
+  transition: all 0.4s ease-in-out;
+}
+
+.about-outer::after {
+  content: "";
+  position: absolute;
+  bottom: -50px;
+  left: -50px;
+  width: 150px;
+  height: 150px;
+  background-color: #ff6600;
+  border-radius: 50%;
+  opacity: 0.2;
+  transition: all 0.4s ease-in-out;
+}
+
+/* Background Animations on Hover */
+.about-outer:hover::before {
+  top: -70px;
+  right: -70px;
+  opacity: 0.3;
+}
+
+.about-outer:hover::after {
+  bottom: -70px;
+  left: -70px;
+  opacity: 0.3;
+}
+#email-info a {
+  color: #3498db; /* Blue color for the email link */
+  text-decoration: none; /* Remove underline from link */
+  font-weight: bold; /* Bold text for email */
+  transition: color 0.3s ease; /* Smooth color transition on hover */
+}
+#email-info a:hover {
+  color: #2980b9; /* Darker blue shade on hover */
+}
+#contact-info address {
+  color: #7f8c8d; /* Lighter grey color for the address */
+}
+#icon-facebook,
+#icon-instagram {
+  font-size: 24px; /* Size of the icon */
+  color: #ffffff; /* Icon color */
+  background-color: #3b5998; /* Facebook blue */
+  width: 50px; /* Set width for the circle */
+  height: 50px; /* Set height for the circle */
+  display: inline-flex; /* Align the icon properly */
+  justify-content: center; /* Center the icon horizontally */
+  align-items: center; /* Center the icon vertically */
+  border-radius: 50%; /* Makes it a circle */
+  transition: background-color 0.3s, transform 0.3s;
+  margin: 0 10px;
+}
+#icon-facebook:hover {
+  background-color: #2d4373; /* Darker blue on hover */
+  transform: scale(1.2); /* Adds a scaling hover effect */
+}
+#icon-instagram:hover {
+  background-color: #2d4373;
+  transform: scale(1.2);
+}
+#icon-facebook:active {
+  background-color: #d35400; /* Dark orange */
+  transform: scale(1.05); /* Slightly smaller scale effect */
+}
+#icon-instagram:active {
+  background-color: #c0392b; /* Deep red-orange */
+  transform: scale(1.05); /* Slightly smaller scale effect */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about-outer {
+    padding: 20px;
+  }
+
+  .about-class {
+    font-size: 24px;
+  }
+
+  .info-class {
+    font-size: 16px;
+  }
+}

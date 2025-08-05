@@ -1,0 +1,266 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* 🌟 Navbar & Headings - Elegant Cursive */
+.nav-links a, h1, h2 {
+    font-family: 'Pacifico', cursive;
+}
+
+
+/* 🌟 Body & Paragraphs - Readable Cursive */
+body, p {
+    font-family: 'Dancing Script', cursive;
+}
+
+/* Navigation Bar */
+header {
+    position: absolute;
+    top: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    animation: fadeInDown 1s ease-out; /* Navigation appears from top */
+}
+
+nav {
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+/* Navigation Container */
+.nav-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+/* Circular Image */
+.circular-image {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid white;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+    flex-shrink: 0;
+    transition: transform 0.3s ease-in-out;
+}
+
+.circular-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Circular Image Hover Effect */
+.circular-image:hover {
+    transform: rotate(360deg);
+}
+
+/* Navigation Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    flex-grow: 1;
+    justify-content: center;
+    gap: 40px;
+    padding: 0;
+}
+
+.nav-links li {
+    display: inline;
+}
+
+.nav-links a {
+    color: black;
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 10px 15px;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Navigation Hover Effect */
+.nav-links a:hover {
+    background: #ff9800;
+    border-radius: 5px;
+    transform: scale(1.1);
+}
+
+/* 🔍 Search Bar */
+.search-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#searchInput {
+    width: 60%;
+    padding: 12px;
+    font-size: 18px;
+    border: 2px solid #ff9800;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s ease-in-out;
+}
+
+#searchInput:focus {
+    border-color: #ff6600;
+    box-shadow: 0px 0px 10px rgba(255, 153, 0, 0.5);
+}
+
+/* Bus List */
+.bus-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Bus Item */
+.bus-item {
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: slideIn 0.8s ease-in-out forwards;
+}
+
+/* Hover Effect for Bus Item */
+.bus-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2);
+    background: #ffeb99;
+}
+
+
+/* Tracking Section */
+.tracking {
+    text-align: center;
+    margin-top: 100px;
+    padding: 50px 20px;
+    opacity: 0;
+    transform: translateY(-20px);
+    animation: fadeIn 1s ease-in-out forwards;
+}
+
+/* Fade-In Animation */
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.tracking h1 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+/* Bus List */
+.bus-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Bus Item */
+.bus-item {
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: slideIn 0.8s ease-in-out forwards;
+}
+
+/* Slide-In Animation */
+@keyframes slideIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Delaying the appearance of each bus item */
+.bus-item:nth-child(1) {
+    animation-delay: 0.3s;
+}
+
+.bus-item:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.bus-item:nth-child(3) {
+    animation-delay: 0.7s;
+}
+
+/* Hover Effect for Bus Item */
+.bus-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2);
+    background: #ffeb99;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #fff;
+    opacity: 0;
+    animation: fadeIn 1.5s ease-in-out forwards;
+    animation-delay: 1s;
+}
+
+footer img {
+    width: 100%;
+    height: auto;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .circular-image {
+        width: 40px;
+        height: 40px;
+    }
+
+    .bus-item {
+        width: 80%;
+        font-size: 18px;
+    }
+}

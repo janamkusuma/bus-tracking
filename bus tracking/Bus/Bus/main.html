@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bus Tracking</title>
+    <link rel="stylesheet" href="main.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation Bar with Circular Image -->
+    <header>
+      <nav>
+        <div class="nav-container">
+          <!-- Circular Image -->
+          <div class="circular-image">
+            <img src="vvitlogo.jpg" alt="Profile" />
+          </div>
+
+          <!-- Navigation Links -->
+          <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="tracking.html">Tracking</a></li>
+            <li><a href="resource.html">Resource</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a class="login-btn" onclick="openLogin()">Login</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <script src="main.js"></script>
+    <div class="background-container">
+      <div class="text-container">
+        <h1 id="animated-text">Welcome to Our Website</h1>
+      </div>
+    </div>
+    <script src="main.js"></script>
+    <!-- Login Popup -->
+    <div id="loginModal" class="modal">
+      <div class="modal-content">
+        <span class="close-btn" onclick="closeLogin()">&times;</span>
+        <h2>LOGIN</h2>
+        <label for="email">EMAIL:</label>
+        <input type="email" id="email" placeholder="Enter your email" />
+
+        <label for="password">KEY:</label>
+        <div class="password-wrapper">
+          <input
+            type="password"
+            id="password"
+            placeholder="Enter your password"
+          />
+          <span class="toggle-password" onclick="togglePassword()"
+            >&#128065;</span
+          >
+        </div>
+
+        <div class="remember-forgot">
+          <input type="checkbox" id="remember" />
+          <label for="remember">Remember Me</label>
+          <a href="#">Forgot Password?</a>
+        </div>
+
+        <button class="login-submit">LOGIN</button>
+        <p>
+          Don't have an account?
+          <a href="#" onclick="switchToRegister()">REGISTER</a>
+        </p>
+      </div>
+    </div>
+
+    <script src="login.js"></script>
+    <script>
+      function openLogin() {
+        document.getElementById("loginModal").style.display = "block";
+      }
+    
+      function closeLogin() {
+        document.getElementById("loginModal").style.display = "none";
+      }
+    </script>
+    
+
+    <!-- Registration Popup -->
+    <div id="registerModal" class="modal">
+      <div class="modal-content">
+        <span class="close-btn" onclick="closeRegister()">&times;</span>
+        <h2>REGISTER</h2>
+
+        <label for="reg-name">FULL NAME:</label>
+        <input type="text" id="reg-name" placeholder="Enter your full name" />
+
+        <label for="reg-email">EMAIL:</label>
+        <input type="email" id="reg-email" placeholder="Enter your email" />
+
+        <label for="reg-password">PASSWORD:</label>
+        <div class="password-wrapper">
+          <input
+            type="password"
+            id="reg-password"
+            placeholder="Create a password"
+          />
+          <span class="toggle-password" onclick="toggleRegisterPassword()"
+            >&#128065;</span
+          >
+        </div>
+
+        <label for="reg-confirm-password">CONFIRM PASSWORD:</label>
+        <input
+          type="password"
+          id="reg-confirm-password"
+          placeholder="Re-enter your password"
+        />
+
+        <button class="register-submit">REGISTER</button>
+        <p>
+          Already have an account?
+          <a href="#" onclick="switchToLogin()">LOGIN</a>
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
